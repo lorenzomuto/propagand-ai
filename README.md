@@ -1,4 +1,8 @@
+![Propagand.ai — Attention is not an accident](assets/banner.svg)
+
 # PROPAGAND.AI
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-111111.svg)](LICENSE) [![Format: Agent Skill](https://img.shields.io/badge/format-Agent%20Skill-C82127.svg)](skills/propagand-ai/SKILL.md)
 
 **Attention is not an accident.**
 
@@ -13,6 +17,16 @@ In one year, Lorenzo grew his audience to 350,000 followers using an emotion-led
 **Emotion first. Evidence always.**
 
 The milestone reflects Lorenzo's personal experience; it is not a controlled study or a guarantee of growth.
+
+## Try it in 60 seconds
+
+Give your agent a post, transcript, comment sample, analytics export or a verified story. Ask:
+
+> Use Propagand.ai to identify the human tension behind this topic, generate three genuinely distinct hooks, and write an original short-form script. Separate verified facts from creative hypotheses.
+
+See [a worked storytelling example](examples/storytelling.md) and [a sample social audit](examples/social-audit.md) before installing.
+
+**If the skill helps you, star this repository to support the project.** Share what worked (and what did not) in [Issues](https://github.com/lorenzomutoph-eng/propagand-ai/issues).
 
 ## Why Propagand.ai?
 
@@ -41,18 +55,17 @@ It adapts selected concepts from Edward Bernays's *Crystallizing Public Opinion*
 
 Propagand.ai uses the shared Agent Skills format: a directory containing a `SKILL.md` manifest. It has no additional dependencies and does not execute background processes.
 
-Clone this repository or download its source from GitHub, then enter the repository directory.
+Install with Git and a POSIX-compatible shell (macOS, Linux or WSL). First-time install commands below clone the source into the current directory and copy the skill into your personal skills directory. Review the [skill instructions](skills/propagand-ai/SKILL.md) before use. If you have already installed it, inspect your existing copy before overwriting.
 
 ### Codex
 
 Install for your user account:
 
 ```bash
-mkdir -p ~/.agents/skills
-cp -R skills/propagand-ai ~/.agents/skills/
+git clone --depth 1 https://github.com/lorenzomutoph-eng/propagand-ai.git && mkdir -p ~/.agents/skills && cp -R propagand-ai/skills/propagand-ai ~/.agents/skills/
 ```
 
-For one project only, copy the folder to that project's `.agents/skills/` directory instead.
+For one project only, copy `propagand-ai/skills/propagand-ai/` into that project's `.agents/skills/` directory instead.
 
 Example prompt:
 
@@ -63,11 +76,10 @@ Example prompt:
 Install for your user account:
 
 ```bash
-mkdir -p ~/.claude/skills
-cp -R skills/propagand-ai ~/.claude/skills/
+git clone --depth 1 https://github.com/lorenzomutoph-eng/propagand-ai.git && mkdir -p ~/.claude/skills && cp -R propagand-ai/skills/propagand-ai ~/.claude/skills/
 ```
 
-For one project only, copy the folder to that project's `.claude/skills/` directory instead.
+For one project only, copy `propagand-ai/skills/propagand-ai/` into that project's `.claude/skills/` directory instead.
 
 Example prompt:
 
@@ -95,6 +107,12 @@ It is designed for transparent editorial work, not manipulation, covert persuasi
 - More platform-specific examples.
 - Evaluation fixtures for factuality, voice consistency and narrative quality.
 - Optional authorized data integrations.
+
+## Contribute
+
+This is an early open-source project. Real-world examples and constructive feedback are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) to submit a reproducible example, documentation fix or improvement.
+
+Created by [Lorenzo Muto](https://github.com/lorenzomutoph-eng).
 
 ## License
 
