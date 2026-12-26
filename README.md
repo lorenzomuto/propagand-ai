@@ -18,6 +18,12 @@ In one year, Lorenzo grew his audience to 350,000 followers using an emotion-led
 
 The milestone reflects Lorenzo's personal experience; it is not a controlled study or a guarantee of growth.
 
+## Try the interactive Story Lab
+
+**[Open the live browser demo](https://lorenzomutoph-eng.github.io/propagand-ai/)** — build a brief, explore a narrative matrix, generate template-based hooks and draft outlines, and copy a ready-to-use prompt for Codex or Claude Code.
+
+The demo is a free, client-side walkthrough, not a hosted AI model or social analytics service. The [full skill](skills/propagand-ai/SKILL.md) performs deeper work in your AI agent using authorized evidence.
+
 ## Try it in 60 seconds
 
 Give your agent a post, transcript, comment sample, analytics export or a verified story. Ask:
