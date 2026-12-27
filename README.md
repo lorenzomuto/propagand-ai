@@ -1,16 +1,16 @@
-![Propagand.ai — Attention is not an accident](assets/banner.svg)
+![Propagand.ai — The 350K Method](assets/banner.svg)
 
-# PROPAGAND.AI
+# PROPAGAND.AI — THE 350K METHOD
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-111111.svg)](LICENSE) [![Format: Agent Skill](https://img.shields.io/badge/format-Agent%20Skill-C82127.svg)](skills/propagand-ai/SKILL.md)
 
 **Attention is not an accident.**
 
-An open-source Agent Skill for social intelligence, editorial strategy and evidence-based storytelling, inspired by Edward Bernays.
+One open-source method for turning social evidence into emotion-led, original storytelling. Use the same workflow in the interactive demo, Codex or Claude Code. Inspired by Edward Bernays and developed by Lorenzo Muto.
 
 Created by **Lorenzo Muto**, storyteller and content creator.
 
-## From 350,000 followers to an open-source skill
+## The story behind The 350K Method
 
 In one year, Lorenzo grew his audience to 350,000 followers using an emotion-led approach to content (creator-reported). Propagand.ai turns the philosophy behind that experience into a reusable editorial workflow: understand the human meaning of a story, create authentic emotional resonance, and earn attention through evidence and original storytelling.
 
@@ -18,13 +18,25 @@ In one year, Lorenzo grew his audience to 350,000 followers using an emotion-led
 
 The milestone reflects Lorenzo's personal experience; it is not a controlled study or a guarantee of growth.
 
+## The five stages
+
+| Stage | What you do | What you leave with |
+| --- | --- | --- |
+| **OBSERVE** | Start with real social discourse, a question or supplied analytics. | Evidence ledger and human tension |
+| **FEEL** | Select an authentic intended emotional experience; treat it as a hypothesis. | One emotional angle |
+| **PROVE** | Verify the claim and identify a concrete, credible detail. | Source-backed reframe |
+| **TELL** | Turn the insight into an original hook, narrative and payoff. | Ready-to-edit story or script |
+| **TEST** | Define one creative variable, a baseline and a measurable outcome. | Test plan and learning loop |
+
+The 350K Method is a structured editorial workflow, not a follower forecast or a validated causal model. The interactive walkthrough and installable Agent Skill are two ways to use this single method.
+
 ## Product Hunt launch — December 27, 2026
 
-Propagand.ai launched on [Product Hunt](https://www.producthunt.com/products/propagand-ai) on December 27, 2026. If you are discovering the project there, start with the interactive Story Lab below or install the full open-source skill in Codex or Claude Code.
+Propagand.ai launched on [Product Hunt](https://www.producthunt.com/products/propagand-ai) on December 27, 2026. If you are discovering the project there, start with the interactive method below or install the full open-source skill in Codex or Claude Code.
 
 For technical questions, reproducible examples or constructive feedback, use [GitHub Issues](https://github.com/lorenzomuto/propagand-ai/issues). For launch discussion, join the Product Hunt conversation.
 
-## Try the interactive Story Lab
+## Try The 350K Method
 
 **[Open the live browser demo](https://lorenzomuto.github.io/propagand-ai/)** — build a brief, explore a narrative matrix, generate template-based hooks and draft outlines, and copy a ready-to-use prompt for Codex or Claude Code.
 
@@ -115,10 +127,10 @@ It is designed for transparent editorial work, not manipulation, covert persuasi
 
 ## Roadmap
 
-- Reusable audit templates and sample analytics datasets.
-- More platform-specific examples.
+- A complete, integrated five-stage interactive workflow.
+- Evidence-led case studies, audit templates and illustrative sample datasets.
 - Evaluation fixtures for factuality, voice consistency and narrative quality.
-- Optional authorized data integrations.
+- Accessible translations and optional authorized data integrations, within the same method.
 
 ## Contribute
 
