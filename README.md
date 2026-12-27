@@ -10,6 +10,8 @@ One open-source method for turning social evidence into emotion-led, original st
 
 Created by **Lorenzo Muto**, storyteller and content creator.
 
+**[Install in one command](#one-command-install-codex-and-claude-code)** · [Try the interactive demo](https://lorenzomuto.github.io/propagand-ai/).
+
 ## The story behind The 350K Method
 
 In one year, Lorenzo grew his audience to 350,000 followers using an emotion-led approach to content (creator-reported). Propagand.ai turns the philosophy behind that experience into a reusable editorial workflow: understand the human meaning of a story, create authentic emotional resonance, and earn attention through evidence and original storytelling.
@@ -77,7 +79,19 @@ It adapts selected concepts from Edward Bernays's *Crystallizing Public Opinion*
 
 ## Install
 
-Propagand.ai uses the shared Agent Skills format: a directory containing a `SKILL.md` manifest. It has no additional dependencies and does not execute background processes.
+Propagand.ai uses the shared Agent Skills format: a directory containing a `SKILL.md` manifest. The skill itself has no additional dependencies and does not execute background processes.
+
+### One-command install (Codex and Claude Code)
+
+```bash
+npx skills add lorenzomuto/propagand-ai --skill propagand-ai -g -a codex -a claude-code
+```
+
+This uses the third-party [Skills CLI](https://github.com/vercel-labs/skills), which requires Node.js 22.20 or newer. It targets both agents for your user account; review the installation prompts before confirming. To install for just one agent, omit the other `-a` option. Omit `-g` for project-local installation. The manual Git installation below remains available if you prefer not to use the CLI.
+
+Activate the same skill with `$propagand-ai` in Codex or `/propagand-ai` in Claude Code.
+
+### Manual installation
 
 Install with Git and a POSIX-compatible shell (macOS, Linux or WSL). First-time install commands below clone the source into the current directory and copy the skill into your personal skills directory. Review the [skill instructions](skills/propagand-ai/SKILL.md) before use. If you have already installed it, inspect your existing copy before overwriting.
 
