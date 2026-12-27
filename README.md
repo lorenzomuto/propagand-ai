@@ -18,6 +18,12 @@ In one year, Lorenzo grew his audience to 350,000 followers using an emotion-led
 
 The milestone reflects Lorenzo's personal experience; it is not a controlled study or a guarantee of growth.
 
+## Product Hunt launch — December 27, 2026
+
+Propagand.ai launched on [Product Hunt](https://www.producthunt.com/products/propagand-ai) on December 27, 2026. If you are discovering the project there, start with the interactive Story Lab below or install the full open-source skill in Codex or Claude Code.
+
+For technical questions, reproducible examples or constructive feedback, use [GitHub Issues](https://github.com/lorenzomutoph-eng/propagand-ai/issues). For launch discussion, join the Product Hunt conversation.
+
 ## Try the interactive Story Lab
 
 **[Open the live browser demo](https://lorenzomutoph-eng.github.io/propagand-ai/)** — build a brief, explore a narrative matrix, generate template-based hooks and draft outlines, and copy a ready-to-use prompt for Codex or Claude Code.
