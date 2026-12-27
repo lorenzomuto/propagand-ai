@@ -38,9 +38,9 @@ For technical questions, reproducible examples or constructive feedback, use [Gi
 
 ## Try The 350K Method
 
-**[Open the live browser demo](https://lorenzomuto.github.io/propagand-ai/)** — build a brief, explore a narrative matrix, generate template-based hooks and draft outlines, and copy a ready-to-use prompt for Codex or Claude Code.
+**[Open the live browser demo](https://lorenzomuto.github.io/propagand-ai/)** — build an evidence brief, then navigate all five stages. Record observation provenance and a claim/reference pair; review the explicit self-reported evidence status; generate template-based hooks, a draft outline and a controlled test; download the worksheet as Markdown or copy an agent prompt. Unchecked, missing or contradicted claims remain research placeholders in the draft.
 
-The demo is a free, client-side walkthrough, not a hosted AI model or social analytics service. The [full skill](skills/propagand-ai/SKILL.md) performs deeper work in your AI agent using authorized evidence.
+The demo is a free, client-side walkthrough, not a hosted AI model or social analytics service. Evidence status is supplied by the user, not automatically verified. The demo sends no inputs to a server. The [full skill](skills/propagand-ai/SKILL.md) performs deeper work in your AI agent using authorized evidence.
 
 ## Try it in 60 seconds
 
@@ -127,12 +127,14 @@ It is designed for transparent editorial work, not manipulation, covert persuasi
 
 ## Roadmap
 
-- A complete, integrated five-stage interactive workflow.
+- More useful editorial review criteria and evidence-led improvements within the integrated five-stage workflow.
 - Evidence-led case studies, audit templates and illustrative sample datasets.
 - Evaluation fixtures for factuality, voice consistency and narrative quality.
 - Accessible translations and optional authorized data integrations, within the same method.
 
 ## Contribute
+
+Smoke-test the browser workflow's logic using Node.js: `node tests/demo-smoke.cjs` (simulated DOM, no dependencies). Visual layout and real browser behavior still require browser testing.
 
 This is an early open-source project. Real-world examples and constructive feedback are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) to submit a reproducible example, documentation fix or improvement.
 
