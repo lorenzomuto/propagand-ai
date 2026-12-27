@@ -22,11 +22,11 @@ The milestone reflects Lorenzo's personal experience; it is not a controlled stu
 
 Propagand.ai launched on [Product Hunt](https://www.producthunt.com/products/propagand-ai) on December 27, 2026. If you are discovering the project there, start with the interactive Story Lab below or install the full open-source skill in Codex or Claude Code.
 
-For technical questions, reproducible examples or constructive feedback, use [GitHub Issues](https://github.com/lorenzomutoph-eng/propagand-ai/issues). For launch discussion, join the Product Hunt conversation.
+For technical questions, reproducible examples or constructive feedback, use [GitHub Issues](https://github.com/lorenzomuto/propagand-ai/issues). For launch discussion, join the Product Hunt conversation.
 
 ## Try the interactive Story Lab
 
-**[Open the live browser demo](https://lorenzomutoph-eng.github.io/propagand-ai/)** — build a brief, explore a narrative matrix, generate template-based hooks and draft outlines, and copy a ready-to-use prompt for Codex or Claude Code.
+**[Open the live browser demo](https://lorenzomuto.github.io/propagand-ai/)** — build a brief, explore a narrative matrix, generate template-based hooks and draft outlines, and copy a ready-to-use prompt for Codex or Claude Code.
 
 The demo is a free, client-side walkthrough, not a hosted AI model or social analytics service. The [full skill](skills/propagand-ai/SKILL.md) performs deeper work in your AI agent using authorized evidence.
 
@@ -38,7 +38,7 @@ Give your agent a post, transcript, comment sample, analytics export or a verifi
 
 See [a worked storytelling example](examples/storytelling.md) and [a sample social audit](examples/social-audit.md) before installing.
 
-**If the skill helps you, star this repository to support the project.** Share what worked (and what did not) in [Issues](https://github.com/lorenzomutoph-eng/propagand-ai/issues).
+**If the skill helps you, star this repository to support the project.** Share what worked (and what did not) in [Issues](https://github.com/lorenzomuto/propagand-ai/issues).
 
 ## Why Propagand.ai?
 
@@ -74,7 +74,7 @@ Install with Git and a POSIX-compatible shell (macOS, Linux or WSL). First-time 
 Install for your user account:
 
 ```bash
-git clone --depth 1 https://github.com/lorenzomutoph-eng/propagand-ai.git && mkdir -p ~/.agents/skills && cp -R propagand-ai/skills/propagand-ai ~/.agents/skills/
+git clone --depth 1 https://github.com/lorenzomuto/propagand-ai.git && mkdir -p ~/.agents/skills && cp -R propagand-ai/skills/propagand-ai ~/.agents/skills/
 ```
 
 For one project only, copy `propagand-ai/skills/propagand-ai/` into that project's `.agents/skills/` directory instead.
@@ -88,7 +88,7 @@ Example prompt:
 Install for your user account:
 
 ```bash
-git clone --depth 1 https://github.com/lorenzomutoph-eng/propagand-ai.git && mkdir -p ~/.claude/skills && cp -R propagand-ai/skills/propagand-ai ~/.claude/skills/
+git clone --depth 1 https://github.com/lorenzomuto/propagand-ai.git && mkdir -p ~/.claude/skills && cp -R propagand-ai/skills/propagand-ai ~/.claude/skills/
 ```
 
 For one project only, copy `propagand-ai/skills/propagand-ai/` into that project's `.claude/skills/` directory instead.
@@ -124,7 +124,7 @@ It is designed for transparent editorial work, not manipulation, covert persuasi
 
 This is an early open-source project. Real-world examples and constructive feedback are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) to submit a reproducible example, documentation fix or improvement.
 
-Created by [Lorenzo Muto](https://github.com/lorenzomutoph-eng).
+Created by [Lorenzo Muto](https://github.com/lorenzomuto). [Social profiles and audience](https://profile.google.com/@lorenzo_muto?safe=active).
 
 ## License
 
