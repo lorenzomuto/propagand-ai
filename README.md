@@ -10,7 +10,7 @@ One open-source method for turning social evidence into emotion-led, original st
 
 Created by **Lorenzo Muto**, storyteller and content creator.
 
-**[Install in one command](#one-command-install-codex-and-claude-code)** · [Try the interactive demo](https://lorenzomuto.github.io/propagand-ai/).
+**[Install in one command](#one-command-install-codex-and-claude-code)** · [Try the interactive demo](https://lorenzomuto.github.io/propagand-ai/) · [Read the Field Guide](METHOD.md).
 
 ## The story behind The 350K Method
 
@@ -31,6 +31,8 @@ The milestone reflects Lorenzo's personal experience; it is not a controlled stu
 | **TEST** | Define one creative variable, a baseline and a measurable outcome. | Test plan and learning loop |
 
 The 350K Method is a structured editorial workflow, not a follower forecast or a validated causal model. The interactive walkthrough and installable Agent Skill are two ways to use this single method.
+
+Read the [Field Guide](METHOD.md) for stage-by-stage decision gates, an illustrative before/after, and a [copyable editorial worksheet](examples/method-worksheet.md).
 
 ## Product Hunt launch — December 27, 2026
 
