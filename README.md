@@ -93,6 +93,17 @@ This uses the third-party [Skills CLI](https://github.com/vercel-labs/skills), w
 
 Activate the same skill with `$propagand-ai` in Codex or `/propagand-ai` in Claude Code.
 
+### Offline ZIP installation
+
+Check [GitHub Releases](https://github.com/lorenzomuto/propagand-ai/releases) for a versioned skill ZIP. When available, download and extract it, review its `SKILL.md`, and copy the contained `propagand-ai/` directory into `~/.agents/skills/` (Codex) or `~/.claude/skills/` (Claude Code). The package contains the skill instructions and MIT license; it does not install software or need network access after download. Use the same activation commands as above. If you already have the skill, review your existing copy before replacing it.
+
+To reproduce the ZIP from a checkout of the matching release tag (Python 3.9+; no third-party dependencies):
+
+```bash
+python3 scripts/package-skill.py /tmp/propagand-ai.zip
+````
+The builder checks the archive against the source files and prints its SHA-256 checksum. Download counts for uploaded release assets represent transfers of that asset, not unique users, installations, or downloads via Git or the Skills CLI.
+
 ### Manual installation
 
 Install with Git and a POSIX-compatible shell (macOS, Linux or WSL). First-time install commands below clone the source into the current directory and copy the skill into your personal skills directory. Review the [skill instructions](skills/propagand-ai/SKILL.md) before use. If you have already installed it, inspect your existing copy before overwriting.
