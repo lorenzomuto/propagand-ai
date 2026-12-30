@@ -10,7 +10,7 @@ One open-source method for turning social evidence into emotion-led, original st
 
 Created by **Lorenzo Muto**, storyteller and content creator.
 
-**[Install in one command](#one-command-install-codex-and-claude-code)** · [Try the interactive demo](https://lorenzomuto.github.io/propagand-ai/) · [Read the Field Guide](METHOD.md).
+**[Install in one command](#one-command-install-codex-and-claude-code)** · [Download offline ZIP (v0.2.0)](https://github.com/lorenzomuto/propagand-ai/releases/download/v0.2.0/propagand-ai-v0.2.0.zip) · [Try the interactive demo](https://lorenzomuto.github.io/propagand-ai/) · [Read the Field Guide](METHOD.md).
 
 ## The story behind The 350K Method
 
@@ -95,13 +95,14 @@ Activate the same skill with `$propagand-ai` in Codex or `/propagand-ai` in Clau
 
 ### Offline ZIP installation
 
-Check [GitHub Releases](https://github.com/lorenzomuto/propagand-ai/releases) for a versioned skill ZIP. When available, download and extract it, review its `SKILL.md`, and copy the contained `propagand-ai/` directory into `~/.agents/skills/` (Codex) or `~/.claude/skills/` (Claude Code). The package contains the skill instructions and MIT license; it does not install software or need network access after download. Use the same activation commands as above. If you already have the skill, review your existing copy before replacing it.
+Download the [verified v0.2.0 skill ZIP](https://github.com/lorenzomuto/propagand-ai/releases/download/v0.2.0/propagand-ai-v0.2.0.zip) or check [GitHub Releases](https://github.com/lorenzomuto/propagand-ai/releases) for newer versions. Extract it, review its `SKILL.md`, and copy the contained `propagand-ai/` directory into `~/.agents/skills/` (Codex) or `~/.claude/skills/` (Claude Code). The package contains the skill instructions and MIT license; it does not install software or need network access after download. Use the same activation commands as above. If you already have the skill, review your existing copy before replacing it.
 
 To reproduce the ZIP from a checkout of the matching release tag (Python 3.9+; no third-party dependencies):
 
 ```bash
 python3 scripts/package-skill.py /tmp/propagand-ai.zip
-````
+```
+
 The builder checks the archive against the source files and prints its SHA-256 checksum. Download counts for uploaded release assets represent transfers of that asset, not unique users, installations, or downloads via Git or the Skills CLI.
 
 ### Manual installation
