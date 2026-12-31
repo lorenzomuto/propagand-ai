@@ -42,7 +42,7 @@ For technical questions, reproducible examples or constructive feedback, use [Gi
 
 ## Try The 350K Method
 
-**[Open the live browser demo](https://lorenzomuto.github.io/propagand-ai/)** — build an evidence brief, then navigate all five stages. Record observation provenance and a claim/reference pair; review the explicit self-reported evidence status; generate template-based hooks, a draft outline and a controlled test; download the worksheet as Markdown or copy an agent prompt. Unchecked, missing or contradicted claims remain research placeholders in the draft.
+**[Open the live browser demo](https://lorenzomuto.github.io/propagand-ai/)** — build an evidence brief, then navigate all five stages. Record observation provenance and a claim/reference pair; review the explicit self-reported evidence status; generate template-based hooks and a draft outline; define an opening comparison with your chosen metric and denominator, evaluation window, historical reference (optional) and decision rule; download the worksheet as Markdown or copy an agent prompt. Unchecked, missing or contradicted claims remain research placeholders in the draft.
 
 The demo is a free, client-side walkthrough, not a hosted AI model or social analytics service. Evidence status is supplied by the user, not automatically verified. The demo sends no inputs to a server. The [full skill](skills/propagand-ai/SKILL.md) performs deeper work in your AI agent using authorized evidence.
 
