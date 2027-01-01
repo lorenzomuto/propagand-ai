@@ -42,7 +42,7 @@ For technical questions, reproducible examples or constructive feedback, use [Gi
 
 ## Try The 350K Method
 
-**[Open the live browser demo](https://lorenzomuto.github.io/propagand-ai/)** — build an evidence brief, then navigate all five stages. Record observation provenance and a claim/reference pair; review the explicit self-reported evidence status; generate template-based hooks and a draft outline; define an opening comparison with your chosen metric and denominator, evaluation window, historical reference (optional) and decision rule; download the worksheet as Markdown or copy an agent prompt. Unchecked, missing or contradicted claims remain research placeholders in the draft.
+**[Open the live browser demo](https://lorenzomuto.github.io/propagand-ai/)** — build an evidence brief, then navigate all five stages. Record observation provenance and a claim/reference pair; review the explicit self-reported evidence status; generate template-based hooks and a draft outline; define an opening comparison with your chosen metric and denominator, evaluation window, historical reference (optional) and decision rule; self-review evidence, emotional relevance, originality, promise/payoff and testability against the Field Guide criteria; download the worksheet as Markdown or copy an agent prompt. Unchecked, missing or contradicted claims remain research placeholders in the draft.
 
 The demo is a free, client-side walkthrough, not a hosted AI model or social analytics service. Evidence status is supplied by the user, not automatically verified. The demo sends no inputs to a server. The [full skill](skills/propagand-ai/SKILL.md) performs deeper work in your AI agent using authorized evidence.
 
@@ -95,7 +95,7 @@ Activate the same skill with `$propagand-ai` in Codex or `/propagand-ai` in Clau
 
 ### Offline ZIP installation
 
-Download the [verified v0.2.0 skill ZIP](https://github.com/lorenzomuto/propagand-ai/releases/download/v0.2.0/propagand-ai-v0.2.0.zip) or check [GitHub Releases](https://github.com/lorenzomuto/propagand-ai/releases) for newer versions. Extract it, review its `SKILL.md`, and copy the contained `propagand-ai/` directory into `~/.agents/skills/` (Codex) or `~/.claude/skills/` (Claude Code). The package contains the skill instructions and MIT license; it does not install software or need network access after download. Use the same activation commands as above. If you already have the skill, review your existing copy before replacing it.
+Download the [verified v0.2.0 skill ZIP](https://github.com/lorenzomuto/propagand-ai/releases/download/v0.2.0/propagand-ai-v0.2.0.zip) or check [GitHub Releases](https://github.com/lorenzomuto/propagand-ai/releases) for newer versions. This is a release snapshot; for the latest editorial review instructions use the current skill installation or build a ZIP from `main`. Extract it, review its `SKILL.md`, and copy the contained `propagand-ai/` directory into `~/.agents/skills/` (Codex) or `~/.claude/skills/` (Claude Code). The package contains the skill instructions and MIT license; it does not install software or need network access after download. Use the same activation commands as above. If you already have the skill, review your existing copy before replacing it.
 
 To reproduce the ZIP from a checkout of the matching release tag (Python 3.9+; no third-party dependencies):
 

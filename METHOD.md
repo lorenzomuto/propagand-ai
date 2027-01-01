@@ -56,7 +56,7 @@ Mark each criterion **Pass**, **Revise** or **Unknown**. This rubric checks whet
 | Promise / payoff | The ending fulfills the opening without withholding a necessary fact. |
 | Testability | One variable and a comparable baseline, metric and window are defined. |
 
-Any unresolved essential factual claim blocks a publish-ready draft. A missing test plan blocks evaluation, not the ability to write a clearly labeled draft.
+Any unresolved essential factual claim blocks a publish-ready draft. A missing test plan blocks evaluation, not the ability to write a clearly labeled draft. In the interactive worksheet, open **Editorial readiness review**, choose a status for each criterion and rebuild. The TEST stage and exported Markdown record these self-assessments. The demo will not let a self-assessed Pass override blocked evidence or missing test-plan inputs. Editing the brief resets the review; it is not automatic verification or publication approval.
 
 ## Copyable worksheet
 

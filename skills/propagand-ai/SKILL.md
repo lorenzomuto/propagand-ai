@@ -132,6 +132,8 @@ For video scripts, deliver a clean, record-ready spoken text. Keep optional hook
 
 Before delivery, check that the hook is fulfilled, the reframe is supported, the language sounds natural, the format fits, the sources are traceable, and the idea is original and transparent.
 
+For FULL workflows or an explicit editorial review, use the same readiness rubric as the interactive worksheet: mark each criterion **Pass**, **Revise** or **Unknown** and state a concise reason. Evidence: essential claims traceable and checked; emotional relevance: authentic intended experience without profiling; originality: distinct angle without copied expression or invented experience; promise/payoff: ending fulfills the opening; testability: one variable, comparable baseline, metric/denominator and evaluation window. Recheck after changes to the draft. Treat self-assessments as inputs, not verified evidence. Unresolved essential factual claims block a publish-ready draft; missing test inputs block evaluation, not drafting. Never compute a predictive score from the rubric.
+
 When testing is requested, change one variable at a time (opening line, opening visual, order of evidence, format or CTA). Define the primary metric, baseline, comparable evaluation window and success criterion in advance. Measure actual observed results rather than inventing a virality score.
 
 Do not publish content, contact people, modify accounts or launch campaigns unless expressly authorized. Default to drafts and analysis.
