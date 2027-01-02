@@ -84,7 +84,7 @@ This scenario is illustrative, not a real campaign, performance test or audience
 
 The second draft makes the potential human significance explicit. It is not proven to perform better; the opening-only test would use the same body in both versions.
 
-See the [longer storytelling example](examples/storytelling.md) and [sample social audit](examples/social-audit.md). For a real creator case study, use dated starting and ending follower counts for the same platform, observation windows, a comparable sample of posts, and contextual changes. Obtain permission for non-public evidence and avoid attributing growth to one factor from observational data alone.
+See the [completed five-stage storytelling worksheet with matched drafts and a predeclared test plan](examples/storytelling.md) and [sample social audit](examples/social-audit.md). For a real creator case study, use dated starting and ending follower counts for the same platform, observation windows, a comparable sample of posts, and contextual changes. Obtain permission for non-public evidence and avoid attributing growth to one factor from observational data alone.
 
 ## Use the method
 

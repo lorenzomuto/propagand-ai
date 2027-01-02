@@ -52,7 +52,7 @@ Give your agent a post, transcript, comment sample, analytics export or a verifi
 
 > Use Propagand.ai to identify the human tension behind this topic, generate three genuinely distinct hooks, and write an original short-form script. Separate verified facts from creative hypotheses.
 
-See [a worked storytelling example](examples/storytelling.md) and [a sample social audit](examples/social-audit.md) before installing.
+See [a completed five-stage worksheet with two matched drafts and a predeclared test plan](examples/storytelling.md) and [a sample social audit](examples/social-audit.md) before installing. Both are explicitly illustrative; neither reports real campaign results.
 
 **If the skill helps you, star this repository to support the project.** Share what worked (and what did not) in [Issues](https://github.com/lorenzomuto/propagand-ai/issues).
 
